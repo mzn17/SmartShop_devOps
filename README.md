@@ -169,3 +169,7 @@ Messages de commit : `type: action` (`feat:`, `fix:`, `ci:`, `docs:`, `chore:`, 
 | `IMAGE_TAG manquant` | `.env.deploy` absent/incomplet : `cp .env.deploy.example .env.deploy` |
 | `unauthorized` sur GHCR | Le package doit rester public, ou se connecter avec `docker login ghcr.io` |
 | Port 3000/5000 occupé | Arrêter l'ancienne pile : `docker compose down` |
+
+## Santé
+
+GET /api/health renvoie {"success":true}.
